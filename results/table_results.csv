@@ -1,0 +1,4 @@
+Sample #,Best Accuracy,Kernel,C,Gamma
+S1,0.636,linear,884.453,0.931
+S2,0.609,linear,422.535,5.227
+S3,0.571,linear,498.031,4.489
