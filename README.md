@@ -78,6 +78,3 @@ The convergence plot shows how the best accuracy evolves over iterations for the
 * Use cross-validation for more robust evaluation
 * Improve visualization and reporting format
 
-## License
-
-This project is intended for academic purposes.
