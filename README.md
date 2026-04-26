@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project implements Support Vector Machine (SVM) optimization on a multi-class dataset. The dataset is processed and split into multiple training and testing samples, and SVM hyperparameters are optimized using a random search approach. The goal is to identify the best-performing model configuration for each sample and analyze convergence behavior.
+This project implements Support Vector Machine (SVM) optimization on a multi-class dataset. The dataset is preprocessed and split into multiple training and testing samples, and SVM hyperparameters are optimized using a random search approach. The objective is to identify the best-performing model configuration for each sample and analyze convergence behavior.
 
 ## Features
 
@@ -13,28 +13,6 @@ This project implements Support Vector Machine (SVM) optimization on a multi-cla
 * Tracking of best accuracy and parameters for each sample
 * Convergence graph for optimization progress
 * Results saved in both CSV and image format
-
-## Project Structure
-
-svm-optimization/
-│
-├── data/
-│   └── dataset.csv
-│
-├── src/
-│   ├── data_loader.py
-│   ├── svm_optimizer.py
-│   ├── evaluator.py
-│   ├── plotter.py
-│
-├── results/
-│   ├── table_results.csv
-│   ├── table_results.png
-│   └── convergence_plot.png
-│
-├── main.py
-├── requirements.txt
-└── README.md
 
 ## Dataset Requirements
 
@@ -64,17 +42,17 @@ svm-optimization/
 
 ## Outputs
 
-1. Table Results (results/table_results.csv and results/table_results.png)
+### Table Results
 
-   * Sample number
-   * Best accuracy (rounded to three decimal places)
-   * Best kernel
-   * Best C value
-   * Best gamma value
+The table below shows the best accuracy and corresponding parameters for each sample.
 
-2. Convergence Plot (results/convergence_plot.png)
+![Table Results](results/table_results.png)
 
-   * Shows optimization progress across iterations for the best-performing sample
+### Convergence Plot
+
+The convergence plot shows how the best accuracy evolves over iterations for the best-performing sample.
+
+![Convergence Plot](results/convergence_plot.png)
 
 ## Installation and Usage
 
@@ -99,3 +77,7 @@ svm-optimization/
 * Add confusion matrix and classification report
 * Use cross-validation for more robust evaluation
 * Improve visualization and reporting format
+
+## License
+
+This project is intended for academic purposes.
